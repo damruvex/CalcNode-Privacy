@@ -1,5 +1,3 @@
- Privacy Policy - CalcNode body { font-family: sans-serif; padding: 20px; line-height: 1.6; max-width: 800px; margin: 0 auto; } h1, h2 { color: #333; }
-
 Privacy Policy for CalcNode
 ===========================
 
