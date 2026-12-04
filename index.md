@@ -1,33 +1,33 @@
-Privacy Policy for CalcNode
-===========================
+# Privacy Policy for CalcNode
 
-Last updated: December 22, 2025
+Last updated: December 4, 2026
 
-We respect your privacy. This Privacy Policy explains that **CalcNode does not collect, store, or share any personal data.**
+This policy describes how CalcNode handles your calculator and converter inputs and uses third-party services.
 
-Data Collection and Usage
--------------------------
+## Data Collection and Usage
 
-We do not collect any personal information (such as names, emails, or location data) or usage data from users of the CalcNode application.
+CalcNode performs calculations and conversions on your device. These features work without an account. When you tap Copy, CalcNode places the result on your device’s clipboard.
 
-All calculations are performed locally on your device.
+## Third-Party Services
 
-Third-Party Services
---------------------
+### Currency exchange rates
 
-The app does not use any third-party services that collect data.
+The Currency converter downloads a public European Central Bank exchange-rate table from [Frankfurter](https://frankfurter.dev/). CalcNode keeps your amounts, expressions, and selected currencies on your device. The latest downloaded rates are saved on your device for offline use and replaced when a newer table is downloaded. You can remove saved rates by clearing CalcNode’s app data.
 
-Children’s Privacy
-------------------
+### Advertising
 
-Since we do not collect any personal data, our app is safe for users of all ages, including children under the age of 13.
+CalcNode uses Google AdMob and requests non-personalized ads. Google’s advertising SDK may process IP addresses, device identifiers, interactions with the app or ads, and diagnostic information to deliver and measure ads and prevent fraud.
 
-Changes to This Policy
-----------------------
+Read more about [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. These changes are effective immediately after they are posted on this page.
+## Children’s Privacy
 
-Contact Us
-----------
+Children can use CalcNode’s calculator and converters without creating an account or entering personal information. If you are a parent or guardian with a privacy question, contact us using the email address below.
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at damruvex@gmail.com.
+## Changes to This Policy
+
+We may update this policy from time to time. Changes take effect when the updated policy is posted on this page.
+
+## Contact Us
+
+For questions or suggestions about this Privacy Policy, email [damruvex@gmail.com](mailto:damruvex@gmail.com).
